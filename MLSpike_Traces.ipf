@@ -119,7 +119,7 @@ Function Process_MLSpike(QA_Ca, QA_Cafit, QA_spiketics, QA_params, ROIdone)
 	variable dt = 0.1647446457990115
 	
 	//Rename
-	string Session = "_Sess5a"
+	string Session = "_Sess6b"
 	string Qa_Ca_String = nameofwave(QA_Ca) + Session
 	string QA_Cafit_String = nameofwave(QA_Cafit) + Session
 	string QA_spiketics_String = nameofwave(QA_spiketics) + Session

@@ -13,7 +13,7 @@ Function LoopDataDelete()
     make/free/t/n=(numDataFolders) ExperimentFolders
     
 //Name of folders and waves you want to find
-    String FolderNameContains = "root:Sess6"
+    String FolderNameContains = "root:session7_mouse_8167"
     String WNameC1 = "ExpConditions"
     String WNameC2 = "Loco_ori*"
     String WNameC3 = "QA_Nor_ori*"

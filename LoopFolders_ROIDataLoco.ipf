@@ -18,7 +18,7 @@ Function GatherROIData()
     make/free/t/n=(numDataFolders) ExperimentFolders
     
 //Name of folders and waves you want to find
-	String FolderNameContains = "root:session1"
+	String FolderNameContains = "root:Sess6"
     String WaveNameContains1 = "ROIData_oriLoco*"
     Variable FilterSize = 20, FilterContrast = 1, FilterLED = 0, FilterDate = date2secs(2020,02,06)
     Variable ColumnSize = 3, ColumnContrast = 4, ColumnLED = 2
@@ -224,8 +224,8 @@ End
 Function GatherROIData_Pos()
 
     // SETTINGS
-    String folderPrefix = "root:Sess6"
-    Variable runAnalysis = 1
+    String folderPrefix = "root:Sess1"
+    Variable runAnalysis = 0
     String roiPrefix = "ROIData_oriLoco"
     String outputFolder = "root:AllDataLoco"
     String outputPath = outputFolder + ":ROIDataSess"

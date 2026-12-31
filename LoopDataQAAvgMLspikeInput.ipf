@@ -5,9 +5,9 @@
 // not already do so: Artemis expects TIFF rows = ROIs, columns = time.
 Function LoopDataQAAvgMLspikeInput()
     // EDIT THESE SETTINGS
-    String FolderSearch = "Sess6_20261106_RevOptoPV5"       // folder-name prefix; searched recursively
+    String FolderSearch = "Sess1_B20261209"       // folder-name prefix; searched recursively
     String WaveSearch = "QA_Nor_ori*"
-    String CellLabel = "RevOptoPV"
+    String CellLabel = "RevOptoVIP"
     Variable TrimReward = 0   // 1 = trim reward QA/Loco/timewaves in place before pooling
     Variable MLFactor = 1
     Variable ExpectedDt = 0.1647

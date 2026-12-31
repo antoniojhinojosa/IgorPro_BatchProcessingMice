@@ -7,12 +7,12 @@
 
 Function LoopDataQAAvg()
     // EDIT THESE SETTINGS. A prefix selects a family of root-level folders.
-    String FolderNameContains = "root:Sess6_20261106_RevOptoPV5"
+    String FolderNameContains = "root:Sess"
     Variable ExactFolder = 0 // 1 = this folder only; 0 = folder prefix/family
-    String WaveNameContains1 = "QA_Norx2_AvgLoco*" // Exact QA name or wildcard
-    String CellFilter = "Pos" // "Pos", "Neg", "NS", or "All"
+    String WaveNameContains1 = "QA_Nor_AvgAll6*" // Exact QA name or wildcard
+    String CellFilter = "All" // "Pos", "Neg", "NS", or "All"
     Variable MLFactor = 1
-    Variable OptoCondition = 1 // 1 = split Control and Opto; 0 = original responses
+    Variable OptoCondition = 0 // 1 = split Control and Opto; 0 = original responses
 
     DFREF originalDFR = GetDataFolderDFR()
     DFREF startingDFR = root:
@@ -271,7 +271,7 @@ Function LoopDataMLSpikes(wave spiketics)
     make/free/t/n=(numDataFolders) ExperimentFolders
     
 //Name of folders and waves you want to find
-    String FolderNameContains = "root:session5"
+    String FolderNameContains = "root:Sess6_B20261218"
     String WaveNameContains1 = "QA_Nor_ori*"
     
  
@@ -661,7 +661,7 @@ Function LoopDataPupilReward()
     make/free/t/n=(numDataFolders) ExperimentFolders
     
 //Name of folders and waves you want to find
-    String FolderNameContains = "root:session1_mouse_4360"
+    String FolderNameContains = "root:session6_mouse_1384"
     String WaveNameContains1 = "AreaPupil"//"QA_Norx2_AvgLoco*"
     String StringtimexL0 = "timex_ori*"
 
